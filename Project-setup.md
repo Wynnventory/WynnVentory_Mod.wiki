@@ -24,5 +24,5 @@ Make sure to format commit messages [accordingly](https://www.conventionalcommit
 #### Minor Changes
 - use feat(minor)
 
-#### Patches:
-Everything apart from the prefixes for major and minor will result in a patch release
+#### Patches
+- Everything apart from the prefixes for major and minor will result in a patch release
