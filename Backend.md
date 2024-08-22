@@ -1,0 +1,1 @@
+Backend source is located at [https://github.com/Aruloci/WynnVentory_Web](https://github.com/Aruloci/WynnVentory_Web). Repository is private.
