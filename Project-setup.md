@@ -6,7 +6,7 @@ For the initial setup add the following line to your JVM arguments:<br/>
 ## Commit Messages
 Make sure to format commit messages [accordingly](https://www.conventionalcommits.org/en/v1.0.0/#summary).
 
-### Types of Commits:
+### Types of Commits
 - **fix**: For patches.
 - **feat**: For minor updates that introduce a new feature.
 - **build**: For changes that affect the build system or external dependencies.
@@ -18,11 +18,11 @@ Make sure to format commit messages [accordingly](https://www.conventionalcommit
 - **perf**: For performance improvements.
 - **test**: For adding or modifying tests.
 
-### Major Changes:
+#### Major Changes
 - use chore(release) or feat(major) 
 
-### Minor Changes:
+#### Minor Changes
 - use feat(minor)
 
-### Patches:
+#### Patches:
 Everything apart from the prefixes for major and minor will result in a patch release
